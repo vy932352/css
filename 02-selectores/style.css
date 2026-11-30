@@ -18,5 +18,130 @@
 
 body {
     background-color: #FFEEB3;
-    color: #8E1523;
+    color: #683b17;
+}
+
+
+
+
+/*
+basicos
+
+selector universal: selecciona todos los elementtos del html y generlmente se utiliza para hacer un reset.
+el simbolo es *
+
+selector de elemento: seleciona un ttipo en el html simplemente con su nombre
+*/
+
+h1 {
+    color: #12070b;
+}
+
+li {
+    color: #a4420f;
+}
+
+/*
+
+selectores de clase y id
+selecion los elementos de html que tengan definida una clase
+clase: .nombre-clase
+id: #nombreid
+
+*/
+
+.kakareta {
+    background-color: #683b17;
+}
+
+#juan {
+    background-color:#bc6b2a;
+    font-size: 22px;    
+} 
+
+.vergoto {
+    font-family: 'Courier New';
+    color: white;
+}
+
+#mrdoor {
+    background-color:#150c05;
+}
+
+
+/*
+selectores combindos
+selector de descendencia: selecciona un elemento que este dentro de otro elemento
+
+selector selector-interno {
+    ...
+}
+
+*/
+
+section h2 {
+    color: #6e5b11;
+}
+
+body .galeria {
+    background-color:#fcf8e9;
+}
+
+.galeria .personajes {
+    background-color:#e7cb64;
+}
+
+
+
+/*
+
+hijos directos
+
+seleccionan los elementos que son hijos directos de un elemento padre   
+       selector > selector-hijo {
+       ,,,
+}
+
+*/  
+
+
+.personajes > li {
+    border : 1px dashed #683b17;
+    text-align: center;
+}
+
+
+/*
+
+elemento adyacente
+selecciona el primer elemento que este inmediatamente despues de otro elemento (hermno)
+       elemento + elementoadyacente {
+       ...
+}
+
+*/  
+
+
+
+.archon + li {
+    font-size: 2rem;
+    color: #42360a;
+}
+
+
+
+/*
+
+hermanos general
+selecciona todos los hermanos de un elemento
+       elemento ~ elementohermano {
+       ...
+}
+
+*/ 
+
+
+.archon ~ li {
+    font-family: 'monospace';
+    text-decoration: line-through;
 }
