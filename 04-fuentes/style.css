@@ -1,0 +1,85 @@
+/*
+aspecto fundmental en el diseño web, influye en estetica, visual y jerarquía visual
+
+para definir una tipografia visual
+
+font-family: nombre de fuente
+
+web safe fonts
+tipografias predeterminadas qque se usan en cualuier sistema
+
+estilo o cateforia
+serif
+sans-serif
+monospace  
+cursive
+fantasy
+
+nombre de familia
+arial
+times new roman
+verdana
+genevaa
+tahoma
+
+
+si el nombre de una familia tiene mas de una palabra, se debe encerrar entre comillas   
+
+*/
+
+
+body {
+    font-family: "serif  ", default del usser agent;
+    font-family: monospace;
+    font-family: cursive;
+    font-family: sans-serif;
+    font-family: fantasy;  
+}
+
+h1 {
+    font-family: arial, helvetica, sans-serif;
+    font-family: "times new roman", times, serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;  
+    font-family: impact, haettenschweiler, 'arial narrow bold', sans-serif;
+    font-family: gill 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;   
+}   
+
+
+/*
+2. fuentes personalizadas
+fuentes que se eligen de acuerdo al estilo de la web o a los lineamientos de la marca
+
+externas
+a traves de recursos en linea o servidores remotos
+
+intternas
+carpetas o servidor propio
+*/
+
+h2 {
+     font-family: "Ballet", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+ /* 
+ 
+  llamado a la typo:
+  @font-face {
+    font-family: "kiwisoda";
+    src: url("ubicacion.formato") format("format"),
+  }
+  
+  */
+
+
+  @font-face {
+    font-family: "kiwisoda";
+    src: url("./kiwisoda.ttf") , format("ttf");
+  }
+
+  p {
+    font-family: kiwisoda;
+  } 

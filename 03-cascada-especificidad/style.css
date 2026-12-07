@@ -16,7 +16,7 @@ la cascada viene de css, "cascade style sheet", si un selector se repite en el c
 
 h1 {
     color: #C4EBC8 !important; /*no usarlo*/
-    font size: 12px;
+    font-size: 12px;
 }
 
 h1 {
