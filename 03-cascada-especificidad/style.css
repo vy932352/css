@@ -1,0 +1,39 @@
+/*
+
+cascada y especificidad
+
+se refiere a como el navegador decide aplicar los estilos
+cascada es orden y especificidad es valor 
+
+1.cascada:
+la cascada viene de css, "cascade style sheet", si un selector se repite en el codigo, aplicara la última regla.
+
+*/
+
+.title {
+    color: #5F4BB6;
+}
+
+h1 {
+    color: #C4EBC8 !important; /*no usarlo*/
+    font size: 12px;
+}
+
+h1 {
+    color: #202A25;
+}
+
+/*
+2. especificidad:
+valor de importancia de los selectores, se aplica de menos a mas importancia
+
+selectores:
+elemento 1
+clase 10
+id 100
+linea 1000
+*/
+
+#title {
+color: #26F0F1;
+}
